@@ -8,6 +8,9 @@ laptop, no cable to anything but power.
 The point was to take the most private, least quantified room in the house and
 meter it like a utility.
 
+**Built with:** Luis ([@WbrandtL](https://github.com/WbrandtL)). I did most of the
+build, including the troubleshooting.
+
 **Sketch:** [`toilet_tracker_all_components`](toilet_tracker_all_components/)
 
 ## Hardware

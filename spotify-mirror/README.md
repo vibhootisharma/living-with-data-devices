@@ -5,6 +5,9 @@ listening to, cycling to the song title and then the account name it belongs to.
 The visual is a web page — [spotify-music-map.netlify.app](https://spotify-music-map.netlify.app)
 — mirrored onto the screen a few times a second over USB.
 
+**Credit:** the browser visualisation is **Luis and Veronika's** work. The Arduino
+side in this folder — the sketch and the mirroring script — is mine.
+
 Putting it on a tiny low-resolution screen was the point: the same data, stripped
 of the gloss it has in a browser.
 
@@ -59,8 +62,7 @@ to be updated together. And the link runs at **1,000,000 baud** — if you chang
 - Earlier versions showed only the visual. Cycling through visual → song →
   account was added because the visual alone didn't tell you whose taste it was.
 
-## Credit
+## A note on data
 
 No Spotify API keys are involved anywhere — the song and account are read off the
-rendered page, and nothing is stored. The visualisation site itself is a
-third-party page, not mine.
+rendered page, and nothing is stored.

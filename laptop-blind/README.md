@@ -7,6 +7,8 @@ opens and closes across the display.
 The earliest piece here, and still unfinished — it's the mechanism that's the
 problem, not the code.
 
+**Credit:** mine.
+
 **Sketch:** [`kintetic_origami`](kintetic_origami/)
 
 ## Hardware

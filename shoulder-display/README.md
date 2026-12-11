@@ -8,6 +8,9 @@ next to your face while you work, visible to everyone except you.
 **Sketch:** [`lcd_shoulder_bowtie`](lcd_shoulder_bowtie/) (the name is left over
 from an earlier bow-tie version of the enclosure)
 
+**Credit:** the display and its enclosure are mine, built on the interaction
+tracker Luis wrote.
+
 ## Hardware
 
 - Arduino Uno, connected to the laptop by USB
@@ -46,8 +49,8 @@ Close the Arduino Serial Monitor before running anything that opens the port.
 
 ## Where the data comes from
 
-The screen-time summary comes from **interaction-tracker** by
-[@WbrandtL](https://github.com/WbrandtL) —
+The screen-time summary comes from **interaction-tracker**, written by Luis
+([@WbrandtL](https://github.com/WbrandtL)) —
 [WbrandtL/interaction-tracker](https://github.com/WbrandtL/interaction-tracker).
 Its dashboard server builds the `S,...` packet and writes it to the serial port
 (`python3 tools/dashboard/server.py --lcd /dev/cu.usbmodem101`). That tracker and

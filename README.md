@@ -1,12 +1,13 @@
 # Living with Data — devices
 
-Six Arduino devices built for an MA UX project about what it feels like to live
+Six Arduino devices from an MA UX group project about what it feels like to live
 inside your own data. Rather than visualising screen time in a dashboard you can
 close, each device puts a number somewhere in the room — on your shoulder, on the
 bathroom wall, over your eyes — where you can't look away from it.
 
-They are built as design probes, not products. Several of them are deliberately
-annoying.
+They are design probes, not products. Several of them are deliberately annoying.
+
+Some were built with teammates; [Credit](#credit) sets out who did what.
 
 > **Framing note:** edit this paragraph — it's a first pass written from the build
 > notes, not from the project write-up.
@@ -29,14 +30,26 @@ inside each folder, because the iteration is part of the work.
 
 ## Credit
 
-Four of these devices read from **interaction-tracker**, a macOS activity tracker
-written by [@WbrandtL](https://github.com/WbrandtL) —
-[WbrandtL/interaction-tracker](https://github.com/WbrandtL/interaction-tracker).
-That tracker is his work, not mine. This repo contains the physical displays I
-built on top of it, plus the small laptop-side scripts that bridge it to the
-Arduinos. Nothing from his repo is copied here.
+Built inside a group project with Luis, Veronika and André.
 
-The project overall was made with Luis, Veronika and André.
+| Device | Who |
+|---|---|
+| Toilet tracker | Built with **Luis**. I did most of the build, including the troubleshooting. |
+| Shoulder display | Mine, built on the interaction tracker Luis wrote. |
+| Spotify mirror | The browser visualisation is **Luis and Veronika's**. The Arduino side in this repo — the sketch and the mirroring script — is mine. |
+| Obscuring glasses | Mine. |
+| Laptop blind | Mine. |
+
+Four of these read from **interaction-tracker**, a macOS activity tracker written
+by Luis — [WbrandtL/interaction-tracker](https://github.com/WbrandtL/interaction-tracker).
+That tracker is his work, not mine. This repo holds the physical displays built
+on top of it, plus the small laptop-side scripts that bridge it to the Arduinos.
+None of his code is copied here.
+
+### Other devices in the project, not in this repo
+
+- **Activity printer** — a receipt printer by **Veronika**, built on the same
+  interaction tracker.
 
 ## Running any of this
 

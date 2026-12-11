@@ -6,6 +6,8 @@ view until you go back.
 
 A productivity tool taken literally.
 
+**Credit:** mine.
+
 **Sketch:** [`glasses_combined_test`](glasses_combined_test/)
 
 ## Hardware
