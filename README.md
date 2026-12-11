@@ -1,16 +1,13 @@
 # Living with Data — devices
 
-Six Arduino devices from an MA UX group project about what it feels like to live
-inside your own data. Rather than visualising screen time in a dashboard you can
+Six Arduino devices from final major project for my MA in User Experience Design about what it feels like to live
+with your own data. Rather than visualising screen time in a dashboard you can
 close, each device puts a number somewhere in the room — on your shoulder, on the
 bathroom wall, over your eyes — where you can't look away from it.
 
 They are design probes, not products. Several of them are deliberately annoying.
 
 Some were built with teammates; [Credit](#credit) sets out who did what.
-
-> **Framing note:** edit this paragraph — it's a first pass written from the build
-> notes, not from the project write-up.
 
 ## The devices
 
@@ -30,7 +27,7 @@ inside each folder, because the iteration is part of the work.
 
 ## Credit
 
-Built inside a group project with Luis, Veronika and André.
+Built inside a group project with André, Luis and Veronika.
 
 | Device | Who |
 |---|---|
@@ -43,7 +40,7 @@ Built inside a group project with Luis, Veronika and André.
 
 Four of these read from **interaction-tracker**, a macOS activity tracker written
 by Luis — [WbrandtL/interaction-tracker](https://github.com/WbrandtL/interaction-tracker).
-That tracker is his work, not mine. This repo holds the physical displays built
+That tracker is his work. This repo holds the physical displays built
 on top of it, plus the small laptop-side scripts that bridge it to the Arduinos.
 None of his code is copied here.
 
@@ -54,8 +51,7 @@ None of his code is copied here.
 
 ## Running any of this
 
-Sketches are written for the **older Arduino IDE (1.8.x)** — the newer version
-doesn't work on this machine, so the sketches avoid anything that needs it.
+Sketches are written for the **older Arduino IDE (1.8.x)**.
 Install the libraries each README lists through *Sketch → Include Library →
 Manage Libraries*.
 
