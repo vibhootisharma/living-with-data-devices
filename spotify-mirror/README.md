@@ -5,8 +5,9 @@ listening to, cycling to the song title and then the account name it belongs to.
 The visual is a web page — [spotify-music-map.netlify.app](https://spotify-music-map.netlify.app)
 — mirrored onto the screen a few times a second over USB.
 
-**Credit:** the browser visualisation is **Luis and Veronika's** work. The Arduino
-side in this folder — the sketch and the mirroring script — is mine.
+**Credit:** the browser app is **Luis and Veronika's** work — I contributed
+feedback and ideas rather than the build. What's mine is the Arduino side in this
+folder: the sketch and the mirroring script that get the visual onto the screen.
 
 Putting it on a tiny low-resolution screen was the point: the same data, stripped
 of the gloss it has in a browser.

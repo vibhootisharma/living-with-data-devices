@@ -6,6 +6,8 @@ interrupts itself with an ad, every ten seconds, like a free streaming tier.
 The data is yours and the interruption is the price of seeing it. That's the
 whole argument of the piece.
 
+**Credit:** mine.
+
 **Sketch:** [`tracker_tft_ads_new`](tracker_tft_ads_new/)
 
 ## Hardware

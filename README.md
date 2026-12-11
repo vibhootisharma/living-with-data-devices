@@ -36,7 +36,8 @@ Built inside a group project with Luis, Veronika and André.
 |---|---|
 | Toilet tracker | Built with **Luis**. I did most of the build, including the troubleshooting. |
 | Shoulder display | Mine, built on the interaction tracker Luis wrote. |
-| Spotify mirror | The browser visualisation is **Luis and Veronika's**. The Arduino side in this repo — the sketch and the mirroring script — is mine. |
+| Spotify mirror | The browser app is **Luis and Veronika's** — I contributed feedback and ideas, not the build. The Arduino side in this repo, the sketch and the mirroring script, is mine. |
+| Ad break display | Mine. |
 | Obscuring glasses | Mine. |
 | Laptop blind | Mine. |
 
