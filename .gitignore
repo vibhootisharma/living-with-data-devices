@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Arduino
+build/
+*.hex
+*.elf
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local config and secrets — keep real keys out of the repo
+.env
+*.local
+secrets.*
